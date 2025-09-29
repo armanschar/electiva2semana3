@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NFL - Liga Nacional de Fútbol Americano</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">NFL</div>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#equipos">Equipos</a></li>
+                <li><a href="#estadisticas">Estadísticas</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <h1>NFL</h1>
+            <p>La Liga Nacional de Fútbol Americano más emocionante del mundo</p>
+            <button class="cta-button" onclick="scrollToStats()">Descubre Más</button>
+        </div>
+    </section>
+
+    <section class="stats fade-in" id="estadisticas">
+        <div class="stats-container">
+            <div class="stat-card">
+                <div class="stat-number" data-target="32">0</div>
+                <div class="stat-label">Equipos</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" data-target="17">0</div>
+                <div class="stat-label">Semanas Regulares</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" data-target="272">0</div>
+                <div class="stat-label">Juegos por Temporada</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number" data-target="1920">0</div>
+                <div class="stat-label">Fundación</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="teams fade-in" id="equipos">
+        <h2>Conferencias y Divisiones</h2>
+        <div class="teams-grid">
+            <div class="team-card">
+                <h3>AFC Este</h3>
+                <p>Bills, Dolphins, Patriots, Jets</p>
+            </div>
+            <div class="team-card">
+                <h3>AFC Norte</h3>
+                <p>Ravens, Bengals, Browns, Steelers</p>
+            </div>
+            <div class="team-card">
+                <h3>AFC Sur</h3>
+                <p>Texans, Colts, Jaguars, Titans</p>
+            </div>
+            <div class="team-card">
+                <h3>AFC Oeste</h3>
+                <p>Broncos, Chiefs, Raiders, Chargers</p>
+            </div>
+            <div class="team-card">
+                <h3>NFC Este</h3>
+                <p>Cowboys, Giants, Eagles, Commanders</p>
+            </div>
+            <div class="team-card">
+                <h3>NFC Norte</h3>
+                <p>Bears, Lions, Packers, Vikings</p>
+            </div>
+            <div class="team-card">
+                <h3>NFC Sur</h3>
+                <p>Falcons, Panthers, Saints, Buccaneers</p>
+            </div>
+            <div class="team-card">
+                <h3>NFC Oeste</h3>
+                <p>Cardinals, Rams, 49ers, Seahawks</p>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contacto">
+        <p>Proyecto estudiantil sobre la NFL</p>
+        <p>¡Vive la emoción del fútbol americano!</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
